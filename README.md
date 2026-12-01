@@ -2,7 +2,7 @@ Spotify Clone 🎵
 
 A Spotify-inspired music streaming interface built using HTML and CSS.
 
-Live Demo:
+Live Demo: https://divyajyoti25.github.io/Spotify-Clone/
 
 Features:
 * Spotify-inspired user interface.
